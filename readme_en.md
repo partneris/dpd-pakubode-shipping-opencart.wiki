@@ -6,10 +6,7 @@ DPD ["Pickup Paku Bode"](http://www.dpd.lv/lv/main/pakubode) is a comfortable an
 
 There are already more than 140 *Pickup Paku Bode* points all over Latvia. They are located in convenient and popular shops, salons and other service locations.
 
-This *Opencart* shipping extension will allow customer to select the available DPD *Pickup Paku Bode* addresses from the list during checkout.
-
-
-## Demonstration
+This *Opencart* shipping extension will allow customer to select the available DPD ["Pickup Paku Bode"](http://www.dpd.com/lv_en/home/pickup_paku_bode) addresses from the list during checkout.
 
 Demo available:
 
@@ -21,13 +18,11 @@ Username: `admin`
 
 Password: `admin` (without update permissions)
 
-## Documentation
-
-### Pre-Requisites
+## Pre-Requisites
 
 vQmod is required for this extension to work. You can obtain latest vQmod from here: https://github.com/vqmod/vqmod
 
-### Installation
+## Installation
 
 1. Make backup of store files and database before you install the module.
 2. Upload the files from the upload folder to your server "Opencart" folder (ussually it's `public_html`). No files are overwritten.
@@ -47,14 +42,14 @@ vQmod is required for this extension to work. You can obtain latest vQmod from h
 
 **Now you can use the module!**
 
-### DPD Paku Bode addresses update
+## DPD Paku Bode addresses update
 
 1. Go to admin `Extensions -> Shipping` (_`Paplašinājumi/Дополнения -> Piegādes veidi/Модули доставки`_), find "DPD Paku Bode" (_Piegāde ar DPD Paku Bode/Доставка с DPD Paku Bode_) and click "Edit" (*Rediģēt/Изменить*).
 
 2. Click the button "Update addresses & Save"  (_Atjaunot adreses un saglabāt/Обновить список и cохранить_). The list of available DPD Paku Bode addresses will be updated from the shipping company.
 
 
-### Uninstallation
+## Uninstallation
 
 1. Go to admin `Extensions -> Shipping` (_`Paplašinājumi/Дополнения -> Piegādes veidi/Модули доставки`_), find "DPD Paku Bode" (_Piegāde ar DPD Paku Bode/Доставка с DPD Paku Bode_) and click "Uninstall" (*Noinstalēt/Удалить*).
 
