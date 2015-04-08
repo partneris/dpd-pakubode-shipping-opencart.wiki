@@ -1,5 +1,5 @@
-# Delivery with DPD *Pickup Paku Bode*  
-Opencart Extension Documentation
+## Delivery with DPD *Pickup Paku Bode*
+### Opencart Extension Documentation
 
 * [English](readme_en)
 * [Latviski](readme_lv)
