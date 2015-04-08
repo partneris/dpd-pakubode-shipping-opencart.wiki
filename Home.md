@@ -1,4 +1,4 @@
-# DPD Pakubode Documentation
+# DPD *Pickup Paku Bode* Documentation
 
 * [English](readme_en)
 * [Latviski](readme_lv)
