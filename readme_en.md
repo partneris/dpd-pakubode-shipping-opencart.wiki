@@ -4,9 +4,9 @@
 
 DPD ["Pickup Paku Bode"](http://www.dpd.lv/lv/main/pakubode) is a comfortable and safe alternative for sending and receiving parcels.
 
-There are already more than 140 Pickup Paku Bode points all over Latvia. They are located in convenient and popular shops, salons and other service locations.
+There are already more than 140 *Pickup Paku Bode* points all over Latvia. They are located in convenient and popular shops, salons and other service locations.
 
-This "Opencart" shipping extension will allow customer to select the available DPD Paku Bode addresses from the list during checkout.
+This *Opencart* shipping extension will allow customer to select the available DPD *Pickup Paku Bode* addresses from the list during checkout.
 
 
 ## Demonstration
