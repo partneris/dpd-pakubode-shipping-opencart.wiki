@@ -1,22 +1,20 @@
 # Delivery with DPD "Pickup Paku Bode" - Documentation
 
-## Description
-
-DPD ["Pickup Paku Bode"](http://www.dpd.lv/lv/main/pakubode) is a comfortable and safe alternative for sending and receiving parcels in Latvia.
-
-There are already more than 140 *Pickup Paku Bode* points all over Latvia. They are located in convenient and popular shops, salons and other service locations.
+## Short Description
 
 This *Opencart* shipping extension will allow customer to select the available DPD ["Pickup Paku Bode"](http://www.dpd.com/lv_en/home/pickup_paku_bode) addresses from the list during checkout.
 
-Demo available:
+[More info about the extension...](http://partneris.lv/dpd-pakubode-shipping)
 
-* Frontend <http://oc5.partneris.lv/> (checkout to see available shipping methods).
+[Buy Extension](http://partneris.lv/dpd-pakubode-shipping)
 
-* Backend <http://oc5.partneris.lv/admin/index.php?route=shipping/dpd_pakubode>
+## Demo available:
 
-Username: `admin`
 
-Password: `admin` (without update permissions)
+* Frontend <http://dpdpakubode.partneris.lv/oc15/> (checkout to see available shipping methods).
+* Backend <http://dpdpakubode.partneris.lv/oc15/admin/index.php?route=shipping/dpd_pakubode>
+	- Username: `admin`
+	- Password: `admin` (without update permissions)
 
 ## Pre-Requisites
 

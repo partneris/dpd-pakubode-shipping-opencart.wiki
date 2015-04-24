@@ -19,12 +19,11 @@ Ar šo paplašinājumu pasūtījuma noformēšanas laikā klientam tiek dota ies
 
 ## Demonstrējums
 
-* Klienta interfeiss <http://oc5.partneris.lv/>
+* Klienta interfeiss <http://dpdpakubode.partneris.lv/oc15/>
+* Vadības panelis <http://dpdpakubode.partneris.lv/oc15/admin/index.php?route=shipping/dpd_pakubode>  
+    - lietotājvārds: `demo`,
+    - parole: `demo` (bez rediģēšanas tiesībām).
 
-* Vadības panelis <http://oc5.partneris.lv/admin/index.php?route=shipping/dpd_pakubode>  
-
-    - lietotājvārds: `admin`,
-    - parole: `admin` (bez rediģēšanas tiesībām).
 
 
 Vairāk par "DPD Paku Bode" pakalpojumiem lasiet <http://www.dpd.lv/>

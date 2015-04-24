@@ -18,8 +18,8 @@
 
 ## Демонстрация
 
-* Интерфейс клиента <http://oc5.partneris.lv/>
-* Панель управления <http://oc5.partneris.lv/admin/index.php?route=shipping/dpd_pakubode>  
+* Интерфейс клиента <http://dpdpakubode.partneris.lv/oc15/>
+* Панель управления <http://dpdpakubode.partneris.lv/oc15/admin/index.php?route=shipping/dpd_pakubode>  
 
     - имя пользователя: `admin`,
     - пароль: `admin` (без прав на редактирование).
