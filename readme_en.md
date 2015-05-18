@@ -71,4 +71,9 @@ vQmod is required for this extension to work. You can obtain latest vQmod from h
 
 ## Support
 
-Support is provided at <http://www.partneris.lv/index.php?route=information/contact> or sending me mail to guntis.e at gmail dot com.
+Submit your request at <http://www.partneris.lv/index.php?route=information/contact> or [report issue on Github](https://github.com/partneris/omniva-shipping-opencart/issues?q=is%3Aopen).
+
+## Release History
+
+* 1.0.1: mai 18 2015: DPD changed destination points address file format and location. Updated extension accordingly.
+* 1.0.0: apr 10 2015: Initial version

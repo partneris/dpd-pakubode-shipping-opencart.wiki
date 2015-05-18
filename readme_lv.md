@@ -88,4 +88,9 @@ Vairāk par "DPD Paku Bode" pakalpojumiem lasiet <http://www.dpd.lv/>
 
 ## Tehniskais atbalsts
 
-Īsi aprakstiet savu jautājumu mūsu mājas lapas [kontaktu sadaļā](http://www.partneris.lv/kontakti) vai arī rakstiet e-pastu: guntis.e@gmail.com.
+Īsi aprakstiet savu jautājumu mūsu mājas lapas [kontaktu sadaļā](http://www.partneris.lv/kontakti) vai arī nosūtiet problēmas pieteikumu [GitHub vietnē](https://github.com/partneris/dpd-pakubode-shipping-opencart/issues)
+
+## Laidienu vēsture
+
+* 1.0.1: mai 18 2015: DPD ir mainījuši piegādes punktu saraksta faila formātu un atrašanās vietu. Attiecīgi ir atjaunots arī paplašinājums.
+* 1.0.0: apr 10 2015: Sākotnējā versija.
